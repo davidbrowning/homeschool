@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "9b334a2f052a71d6",
+    "type": "split",
+    "children": [
+      {
+        "id": "e41c3d889be0e8fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "487ca81cc7fa5c9a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "music/practice/Lesson 2 - Fingers.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lesson 2 - Fingers"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b7aa3f99e0294211",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "afd35f774ef0be26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "music/practice/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f54eef63c1731f24",
+    "type": "split",
+    "children": [
+      {
+        "id": "393daa526aa8cb81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6957196ec27590a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8f599e1d5e739907",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7d1a6d2713a54bd9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ceff12f4188c7229",
+    "type": "split",
+    "children": [
+      {
+        "id": "2953faca23a89371",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de5d379b05533489",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "music/practice/Lesson 2 - Fingers.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lesson 2 - Fingers"
+            }
+          },
+          {
+            "id": "68d238cab8c452df",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "music/practice/Lesson 2 - Fingers.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Lesson 2 - Fingers"
+            }
+          },
+          {
+            "id": "e693e440c4983c18",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7cc0212e8bf221b3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "92be03ab6176dfd0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "music/practice/Lesson 2 - Fingers.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Lesson 2 - Fingers"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "487ca81cc7fa5c9a",
+  "lastOpenFiles": [
+    "music/practice/Lesson 1 - Note names.md",
+    "music/practice/Lesson 2 - Fingers.md",
+    "music/practice/i. Learning to Play an Instrument.md",
+    "french/spoken/informal/i. Learning another Language.md",
+    "music/practice/README.md",
+    "french/spoken/informal/Lesson 1 - Ou est le Toilette?.md",
+    "french/spoken/informal/README.md"
+  ]
+}

@@ -1,3 +1,5 @@
+# Practical Spoken French
+
 Informal, written french is designed to be used as a tool for travel. It will include the following
 
 * Locating the restroom
@@ -9,3 +11,4 @@ Informal, written french is designed to be used as a tool for travel. It will in
 * Small talk (introductions, work, family life, etc)
 * Getting to know a person
 
+Passing the course involves holding a conversation with me in french on all of the above
