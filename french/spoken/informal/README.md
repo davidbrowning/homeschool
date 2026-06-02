@@ -12,3 +12,6 @@ Informal, written french is designed to be used as a tool for travel. It will in
 * Getting to know a person
 
 Passing the course involves holding a conversation with me in french on all of the above
+
+Resources
+https://www.lawlessfrench.com

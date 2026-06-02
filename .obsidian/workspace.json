@@ -13,32 +13,47 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "music/practice/Lesson 2 - Fingers.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lesson 2 - Fingers"
-            }
-          }
-        ]
-      },
-      {
-        "id": "b7aa3f99e0294211",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "afd35f774ef0be26",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "music/practice/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "README"
+            }
+          },
+          {
+            "id": "afd35f774ef0be26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "french/vocabulary/Vocabulary Verbs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Vocabulary Verbs"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "a65a0fcc7bb64ce1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c011ba6b347a131e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "french/vocabulary/Vocabulary Objects.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Vocabulary Objects"
             }
           }
         ]
@@ -203,14 +218,28 @@
       "bases:Create new base": false
     }
   },
-  "active": "487ca81cc7fa5c9a",
+  "active": "afd35f774ef0be26",
   "lastOpenFiles": [
+    "french/vocabulary/Vocabulary Objects.md",
+    "french/vocabulary/Vocabulary Questions.md",
+    "french/vocabulary/Vocabulary Table Of Contents.md",
+    "french/vocabulary/Vocabulary Verbs.md",
+    "french/spoken/informal/Lesson 3 - Food.md",
+    "french/vocabulary/Vocabulary Phrases.md",
+    "french/vocabulary/Vocabulary Location Words.md",
+    "french/vocabulary/Vocabulary Greetings.md",
+    "french/vocabulary/Vocabulary Conversation.md",
+    "french/vocabulary/Vocabulary Articles.md",
+    "music/practice/Lesson 3 - More Note Names.md",
     "music/practice/Lesson 1 - Note names.md",
     "music/practice/Lesson 2 - Fingers.md",
-    "music/practice/i. Learning to Play an Instrument.md",
+    "french/spoken/informal/Lesson 2 - Greetings.md",
+    "french/spoken/informal/Lesson 1 - Ou est la Toilette?.md",
+    "french/vocabulary",
+    "french/spoken/informal/Untitled",
     "french/spoken/informal/i. Learning another Language.md",
+    "french/spoken/informal/README.md",
     "music/practice/README.md",
-    "french/spoken/informal/Lesson 1 - Ou est le Toilette?.md",
-    "french/spoken/informal/README.md"
+    "music/practice/i. Learning to Play an Instrument.md"
   ]
 }

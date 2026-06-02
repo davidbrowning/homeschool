@@ -13,3 +13,7 @@ The goal of this course is two-fold
  - [ ] Ode to Joy
  - [ ] Twinkle Twinkle Little Star
  - [ ] Heart and Soul
+
+
+Resources
+https://www.youtube.com/@SouthShorePianoSchool
